@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* Calculator body */
+.calculator {
+    width: 430px;
+    padding: 35px 30px;
+    background-color: black;
+    border-radius: 35px;
+}
+
+/* Display area */
+.display {
+    height: 330px;
+    position: relative;
+}
+
+/* Welcome text */
+.welcome {
+    background-color: white;
+    color: black;
+
+    height: 105px;
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 30px;
+    white-space: nowrap;
+}
+
+/* Calculator result */
+.result {
+    color: white;
+    font-size: 58px;
+    text-align: right;
+
+    position: absolute;
+    right: 20px;
+    bottom: 25px;
+}
+
+/* Buttons container */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* All buttons */
+button {
+    width: 80px;
+    height: 80px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #292929;
+    color: white;
+
+    font-size: 35px;
+    cursor: pointer;
+}
+
+/* Top function buttons */
+button.function {
+    background-color: #aaaaaa;
+    color: black;
+}
+
+/* Operator buttons */
+button.operator {
+    background-color: #ff9d00;
+    color: white;
+}
+
+/* Button hover effects */
+button:hover {
+    opacity: 0.8;
+}
+
+/* Button click effect */
+button:active {
+    transform: scale(0.95);
+}
